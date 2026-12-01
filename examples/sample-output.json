@@ -1,0 +1,155 @@
+[
+  {
+    "name": "terra",
+    "title": "Spatial Data Analysis",
+    "version": "1.9-60",
+    "description": "Methods for spatial data analysis with vector (points, lines, polygons) and raster (grid) data. Methods for vector data include geometric operations such as intersect and buffer. Raster methods includ...",
+    "published": "2026-11-20",
+    "downloadsLastMonth": 485884,
+    "reverseDependencies": 625,
+    "license": "GPL (>= 3)",
+    "maintainer": "Robert J. Hijmans",
+    "authors": "Robert J. Hijmans, Andrew Brown, A. Márcia Barbosa, Emanuele Cordano, Krzysztof Dyba, Roger Bivand, Michael Chirico, Edzer Pebesma, Barry Rowlingson, Michael D. Sumner",
+    "requiresR": ">= 3.5.0",
+    "depends": [
+      "methods"
+    ],
+    "imports": [
+      "Rcpp",
+      "stats"
+    ],
+    "suggests": [
+      "igraph",
+      "deldir",
+      "htmlwidgets",
+      "ncdf4",
+      "future",
+      "XML",
+      "parallel",
+      "sf",
+      "leaflet",
+      "future.apply",
+      "tinytest"
+    ],
+    "linkingTo": [
+      "Rcpp"
+    ],
+    "needsCompilation": true,
+    "website": "https://rspatial.org/",
+    "repository": null,
+    "bugReports": "https://github.com/rspatial/terra/issues",
+    "url": "https://cran.r-project.org/package=terra",
+    "source": "search spatial"
+  },
+  {
+    "name": "plyr",
+    "title": "Tools for Splitting, Applying and Combining Data",
+    "version": "1.8.9",
+    "description": "A set of tools that solves a common set of problems: you need to break a big problem down into manageable pieces, operate on each piece and then put all the pieces back together. For example, you migh...",
+    "published": "2023-10-02",
+    "downloadsLastMonth": 482880,
+    "reverseDependencies": 634,
+    "license": "MIT + file LICENSE",
+    "maintainer": "Hadley Wickham",
+    "authors": "Hadley Wickham",
+    "requiresR": ">= 3.1.0",
+    "depends": [],
+    "imports": [
+      "Rcpp"
+    ],
+    "suggests": [
+      "iterators",
+      "doParallel",
+      "abind",
+      "itertools",
+      "foreach",
+      "tcltk",
+      "covr",
+      "testthat"
+    ],
+    "linkingTo": [
+      "Rcpp"
+    ],
+    "needsCompilation": true,
+    "website": "http://had.co.nz/plyr",
+    "repository": "https://github.com/hadley/plyr",
+    "bugReports": "https://github.com/hadley/plyr/issues",
+    "url": "https://cran.r-project.org/package=plyr",
+    "source": "search spatial"
+  },
+  {
+    "name": "sf",
+    "title": "Simple Features for R",
+    "version": "1.1-3",
+    "description": "Support for simple feature access, a standardized way to encode and analyze spatial vector data. Binds to 'GDAL' <doi:10.5281/zenodo.5884351> for reading and writing data, to 'GEOS' <doi:10.5281/zenod...",
+    "published": "2026-09-11",
+    "downloadsLastMonth": 302283,
+    "reverseDependencies": 1325,
+    "license": "GPL-2 | MIT + file LICENSE",
+    "maintainer": "Edzer Pebesma",
+    "authors": "Edzer Pebesma, Roger Bivand, Etienne Racine, Michael Sumner, Ian Cook, Tim Keitt, Robin Lovelace, Hadley Wickham, Jeroen Ooms, Kirill Müller, Thomas Lin Pedersen, Dan Baston, Dewey Dunnington, Alexandre Courtiol",
+    "requiresR": ">= 4.1.0",
+    "depends": [
+      "methods"
+    ],
+    "imports": [
+      "DBI",
+      "classInt",
+      "stats",
+      "graphics",
+      "grid",
+      "grDevices",
+      "s2",
+      "utils",
+      "tools",
+      "units"
+    ],
+    "suggests": [
+      "mapview",
+      "RPostgreSQL",
+      "maps",
+      "pool",
+      "RSQLite",
+      "blob",
+      "ggplot2",
+      "odbc",
+      "rmarkdown",
+      "spatstat",
+      "spatstat.geom",
+      "terra",
+      "tidyr",
+      "rlang",
+      "tidyselect",
+      "stars",
+      "RPostgres",
+      "testthat",
+      "spatstat.utils",
+      "wk",
+      "Matrix",
+      "nanoarrow",
+      "lwgeom (>=\n0.2-14)",
+      "pbapply",
+      "covr",
+      "tibble",
+      "vctrs",
+      "spatstat.random",
+      "raster",
+      "knitr",
+      "pillar",
+      "spatstat.linnet",
+      "dplyr",
+      "sp",
+      "tmap",
+      "microbenchmark"
+    ],
+    "linkingTo": [
+      "Rcpp"
+    ],
+    "needsCompilation": true,
+    "website": "https://r-spatial.github.io/sf/",
+    "repository": "https://github.com/r-spatial/sf",
+    "bugReports": "https://github.com/r-spatial/sf/issues",
+    "url": "https://cran.r-project.org/package=sf",
+    "source": "search spatial"
+  }
+]
